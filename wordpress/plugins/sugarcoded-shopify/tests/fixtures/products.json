@@ -1,0 +1,18 @@
+{"products":{"nodes":[
+ {"title":"Sheer Chevron Long Sleeve Blouse","handle":"sheer-chevron","onlineStoreUrl":"https://shop.example/products/sheer-chevron","availableForSale":true,
+  "featuredImage":{"url":"https://cdn.example/a.jpg","altText":"Blouse","width":600,"height":800},
+  "priceRange":{"minVariantPrice":{"amount":"17.68","currencyCode":"USD"},"maxVariantPrice":{"amount":"17.68","currencyCode":"USD"}},
+  "compareAtPriceRange":{"minVariantPrice":{"amount":"0.0","currencyCode":"USD"}}},
+ {"title":"Ranged Sweater","handle":"ranged","onlineStoreUrl":"https://shop.example/products/ranged","availableForSale":true,
+  "featuredImage":{"url":"https://cdn.example/b.jpg","altText":null,"width":600,"height":800},
+  "priceRange":{"minVariantPrice":{"amount":"24.5","currencyCode":"USD"},"maxVariantPrice":{"amount":"38.2","currencyCode":"USD"}},
+  "compareAtPriceRange":{"minVariantPrice":{"amount":"30.0","currencyCode":"USD"}}},
+ {"title":"Unpublished Pants","handle":"unpublished","onlineStoreUrl":null,"availableForSale":true,
+  "featuredImage":null,
+  "priceRange":{"minVariantPrice":{"amount":"49.32","currencyCode":"USD"},"maxVariantPrice":{"amount":"49.32","currencyCode":"USD"}},
+  "compareAtPriceRange":{"minVariantPrice":{"amount":"0.0","currencyCode":"USD"}}},
+ {"title":"Tom's <b>\"Top\"</b>","handle":"no-image","onlineStoreUrl":"https://shop.example/products/no-image","availableForSale":false,
+  "featuredImage":null,
+  "priceRange":{"minVariantPrice":{"amount":"61.52","currencyCode":"USD"},"maxVariantPrice":{"amount":"61.52","currencyCode":"USD"}},
+  "compareAtPriceRange":{"minVariantPrice":{"amount":"61.52","currencyCode":"USD"}}}
+]}}

@@ -1,0 +1,5 @@
+{"collections":{"nodes":[
+ {"title":"Tops","handle":"tops","onlineStoreUrl":"https://shop.example/collections/tops","image":{"url":"https://cdn.example/tops.jpg","altText":"Tops"}},
+ {"title":"Hidden","handle":"hidden","onlineStoreUrl":null,"image":null},
+ {"title":"Pants","handle":"pants","onlineStoreUrl":"https://shop.example/collections/pants","image":null}
+]}}
